@@ -22,6 +22,10 @@ body{
 
 }
 
+.stats__title{
+    font-size: 30px;
+}
+
 .stats__grid{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
