@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     try{
         // Запрашиваем данные
-        const response = await fetch('data.json');
+        const response = await fetch('data/data.json');
         //  Проверяем ответ: 200 = всё хорошо, что-то другое = ошибка сервиса
         if (!response.ok) {
             throw new Error('Сервер ответил ошибкой: ' + response.status);
